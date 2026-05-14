@@ -1,0 +1,9 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: websocket1
+  devtools:
+    restart:
+      enabled: true
